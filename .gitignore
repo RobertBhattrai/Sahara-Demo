@@ -1,0 +1,70 @@
+# =============================================================================
+# Sahara — Django Backend .gitignore
+# =============================================================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+.env.bak
+
+# Environment variables — NEVER commit real secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+db.sqlite3
+*.sqlite3
+
+# Django generated
+staticfiles/
+*.log
+
+# Media / user uploads
+media/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.pytest.ini
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+
+# Node (if frontend exists in same repo)
+node_modules/
+.next/
+.nuxt/
+dist/
